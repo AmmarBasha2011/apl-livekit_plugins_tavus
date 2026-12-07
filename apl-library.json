@@ -2,7 +2,7 @@
   "name": "livekit_plugins_tavus",
   "package": "livekit-plugins-tavus",
   "version": "1.0.0",
-  "title": "مكتبة livekit_plugins_tavus — مكتبة livekit للغة APL للغة APL",
+  "title": "مكتبة livekit_plugins_tavus للغة APL",
   "description": "مكتبة livekit للغة APL. كلمات عربية للغة APL تلف حزمة livekit.",
   "entry": "livekit_plugins_tavus_funcs.py",
   "license": "PSF-2.0",
