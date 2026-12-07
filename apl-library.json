@@ -1,0 +1,20 @@
+{
+  "name": "livekit_plugins_tavus",
+  "package": "livekit-plugins-tavus",
+  "version": "1.0.0",
+  "title": "مكتبة livekit_plugins_tavus — مكتبة livekit للغة APL للغة APL",
+  "description": "مكتبة livekit للغة APL. كلمات عربية للغة APL تلف حزمة livekit.",
+  "entry": "livekit_plugins_tavus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "livekit-plugins-tavus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "livekit_plugins_tavus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-livekit_plugins_tavus"
+}
